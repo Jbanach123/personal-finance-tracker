@@ -1,0 +1,25 @@
+# Personal data — NEVER commit these (real financial data)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor/OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Leftover/working folders — remove this line if you actually want "old/" tracked
+old/
