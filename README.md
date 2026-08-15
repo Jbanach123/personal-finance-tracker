@@ -10,7 +10,9 @@ replacement for a personal Excel sheet) and grew into a small full net-worth
 tracker, with the investment portfolio as one component of the bigger
 picture.
 
-![Preview](preview.gif)
+<p align="center">
+  ![Preview](preview.gif)
+</p>
 
 ## Features
 
