@@ -11,7 +11,7 @@ tracker, with the investment portfolio as one component of the bigger
 picture.
 
 <p align="center">
-  ![Preview](preview.gif)
+ <img src="preview.gif" alt="App demo" >
 </p>
 
 ## Features
