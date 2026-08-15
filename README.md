@@ -10,6 +10,8 @@ replacement for a personal Excel sheet) and grew into a small full net-worth
 tracker, with the investment portfolio as one component of the bigger
 picture.
 
+![Preview](preview.gif)
+
 ## Features
 
 - **Dashboard** — net worth snapshot, portfolio totals, month-over-month
